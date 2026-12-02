@@ -33,7 +33,7 @@ pipeline
  )
  ]) {
  bat 'docker login -u %DOCKER_USER% -p'
-%DOCKER_PASS%'
+'%DOCKER_PASS%'
  bat 'docker push %DOCKER_IMAGE%:latest'
  bat 'docker logout'
  }
